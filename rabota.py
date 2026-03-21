@@ -65,10 +65,10 @@ def calculate_weights(matrix):
     return weights, cr
 
 def main():
-    print("=" * 60)
+   
     print("МЕТОД АНАЛИЗА ИЕРАРХИЙ (МАИ) СААТИ")
     print("Выбор лучшей работы")
-    print("=" * 60)
+
     
     # Ввод 5 критериев
     print("\n--- ШАГ 1: ВВОД КРИТЕРИЕВ ---")
@@ -114,9 +114,9 @@ def main():
             print(f"  {a}: {w:.4f}")
     
     # Шаг 5: Итоговый расчёт
-    print("\n" + "=" * 60)
+ 
     print("--- ШАГ 5: ИТОГОВЫЙ РЕЗУЛЬТАТ ---")
-    print("=" * 60)
+
     
     alt_matrix = np.array(all_alt_weights).T
     global_priorities = np.dot(alt_matrix, criteria_weights)
@@ -132,7 +132,7 @@ def main():
     print("\n" + "🏆" * 20)
     print(f"ЛУЧШИЙ ВАРИАНТ: {results[0][0]}")
     print(f"С приоритетом: {results[0][1]:.4f} ({results[0][1]*100:.2f}%)")
-    print("🏆" * 20)
+    
     
     print("\nРанжирование всех вариантов:")
     for i, (alt, priority) in enumerate(results, 1):
